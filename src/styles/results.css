@@ -28,6 +28,20 @@
 .scenario[aria-pressed=true] { background: var(--panel-strong); border-color: var(--accent); }
 .scenario small { font-size: 12px; }
 
+.shift-verdict { border-color: var(--accent); }
+.verdict-rule { font-size: 13px; margin-bottom: 12px; }
+.verdict-list { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 8px; }
+.verdict-list li {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  border: 1px solid var(--line); background: var(--bg); padding: 10px 13px;
+}
+.verdict-list li.is-adopt { border-left: 4px solid var(--good); }
+.verdict-list li:not(.is-adopt) { border-left: 4px solid var(--warn); }
+.verdict-list small { color: var(--muted); }
+.verdict-drill { font: 600 13px var(--code); color: var(--fg); margin-bottom: 0; overflow-wrap: anywhere; }
+.run-choice-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.pin-line { font: 600 13px var(--code); color: var(--fg); margin-bottom: 10px; overflow-wrap: anywhere; }
+
 .plot-diagram { display: block; width: 100%; max-height: 255px; margin: 0 auto 14px; background: var(--panel); border: 1px solid var(--line); }
 .plot-diagram rect { fill: var(--panel-strong); stroke: var(--line); vector-effect: non-scaling-stroke; }
 .plot-diagram [data-tone=good] rect { fill: color-mix(in oklch, var(--accent) 25%, var(--panel)); stroke: var(--accent); }
